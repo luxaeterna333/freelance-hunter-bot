@@ -23,7 +23,7 @@ ANALYSIS_PROMPT = """Оцени фриланс-ЗАКАЗ (разовый про
 Ответь ТОЛЬКО валидным JSON (без markdown, без ```):
 {{"ai_score": <1-100>, "complexity": "<easy|medium|hard>", "technologies": "<через запятую>", "summary": "<1-2 предложения на русском>", "is_hot": <true/false>, "profitability": <0.0-1.0>, "win_chance": <0.0-1.0>, "suggested_price": <число или null>, "suggested_days": <число или null>}}
 
-Score: тг-бот/парсер/скрипт=80-100, API-интеграция=70-90, веб-проект=40-60, постоянка/штат=0-10."""
+Score: тг-бот/парсер/скрипт=80-100, API-интеграция=70-90, лендинг/сайт/интернет-магазин=60-80, постоянка/штат=0-10."""
 
 
 def _extract_json(text: str) -> dict:

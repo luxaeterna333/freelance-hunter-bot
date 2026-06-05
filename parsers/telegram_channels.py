@@ -4,33 +4,27 @@ from bs4 import BeautifulSoup
 from .base import BaseParser, VacancyData
 
 CHANNELS = [
-    "freelance_hunt_work",
-    "freelancetaverna",
-    "devjob",
-    "thisisfreel",
-    "webfreelancepro",
-    "python_freelance",
-    "zapros_it",
-    "freelance_orders",
-    "bot_jobs",
-    "tg_freelance",
-    "freelance_it_orders",
-    "dev_freelance",
-    "itfrilans",
-    "it_freelancing",
-    "freelancedevjobs",
+    "freelancetaverna",       # active daily, mixed freelance orders
+    "it_zakazy",              # active daily, IT orders with prices
+    "freelance_zakazy",       # active daily, freelance orders
 ]
 
 KEYWORDS = [
+    # Боты и автоматизация
     "бот", "bot", "парс", "pars", "scraping", "telegram", "python",
     "скрипт", "script", "интеграци", "integrat", "api",
     "backend", "бэкенд", "fastapi", "django", "flask",
     "aiohttp", "aiogram", "selenium", "playwright",
+    # Сайты и веб
+    "сайт", "лендинг", "landing", "website", "веб", "web",
+    "интернет-магазин", "wordpress", "tilda", "тильда",
+    "верстк", "html", "css", "frontend", "фронтенд",
+    "разработка сайт", "создание сайт",
 ]
 
 EXCLUDE = [
-    "копирайт", "дизайн", "рилс", "монтаж", "smm", "seo",
-    "маркетолог", "авитолог", "таргетолог", "верстальщик",
+    "копирайт", "рилс", "монтаж", "smm",
+    "маркетолог", "авитолог", "таргетолог",
     "иллюстр", "3d", "unity", "gamedesign",
     "в штат", "full-time", "fulltime", "в офис", "офисная",
 ]

@@ -5,6 +5,8 @@ from .base import BaseParser, VacancyData
 CATEGORIES = [
     "/projects/category/programmirovanie/",
     "/projects/category/sozdanie-sajtov/",
+    "/projects/category/verstka/",
+    "/projects/category/internet-magaziny/",
 ]
 
 
@@ -30,6 +32,11 @@ class FLParser(BaseParser):
         items = []
 
         for div in soup.select("[id^='project-item']"):
+            # Skip "Вакансия" (paid response) — keep only "Заказ" (free response)
+            foot = div.select_one(".b-post__foot")
+            if foot and "Вакансия" in foot.get_text():
+                continue
+
             link_el = div.select_one("h2 a")
             if not link_el:
                 continue
